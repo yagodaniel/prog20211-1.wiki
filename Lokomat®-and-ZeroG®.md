@@ -1,5 +1,15 @@
+### Instituto Santos Dumont
+### Instituto Internacional de Neurociências Edmond e Lily Safra - IIN-ELS
+### Fundamentos de Programação
+### Yago Daniel Souto
+
+# INTRODUÇÃO
 A lesão causada no tecido nervoso pode acarretar diversas sequelas motoras, sensoriais e/ou cognitivas, de acordo com o mecanismo, a localização e a extensão do foco da lesão. Estas sequelas desencadeiam uma série de disfunções e incapacidades para a vida dos pacientes e implicam na necessidade de adaptações aos graus variáveis de comprometimento, caracterizando a incapacidade crônica como o principal ônus do AVE. Uma das mais importantes sequelas motoras do AVE é a hemiparesia. Um dos mecanismos envolvidos na instalação deste quadro é a lesão das vias neurais descendentes, que provoca anormalidades no padrão espaço-temporal de recrutamento das unidades motoras, prejudicando a habilidade dos músculos em gerar tensão pela alteração nos padrões de iniciação e execução dos movimentos e interferindo diretamente na função lomocotora desses pacientes. 
+
+# LOKOMAT®
 O desenvolvimento de dispositivos robóticos de auxílio à marcha tem como objetivo facilitar as funções motoras e intensificar os resultados positivos desta abordagem de terapia pela inclusão de sistemas de biofeedback na terapia (RIENER et al, 2006). Com este intuito foi desenvolvido o Lokomat (Hocoma, AG, Suíça), uma órtese motorizada desenvolvida para auxiliar a execução dos movimentos da marcha. Ele consiste de um exoesqueleto controlado por computador, o qual é acoplado aos membros inferiores do indivíduo. Ao mesmo tempo o corpo é mantido sobre uma esteira motorizada por um mecanismo de suspensão de peso. O exoesqueleto age de maneira similar à proveniente da assistência manual durante o treino de marcha em terapias convencionais, simulando trajetórias consistentes com o padrão de marcha normal.
+
+## Sistema Haptic Feedback
 Uma das características deste equipamento é o uso de um sistema de _haptic feedback_, ou seja, uma conexão entre a máquina e o indivíduo capaz de responder aos mínimos desvios da trajetória de cada segmento durante a marcha.
 É importante destacar que esta resposta depende do nível de assistência requerido pelo paciente em cada segmento do membro inferior durante as diferentes fases da marcha, podendo variar de auxílio total à independência para executar determinado componente do movimento. Desta forma, a terapia torna-se específica e personalizada. O Lokomat gera dados referentes ao:
 * Torque;
@@ -14,6 +24,7 @@ Portanto, o Lokomat é um exoesqueleto de alta tecnologia que pode se prender a 
 
 [https://video.medicalexpo.com/video_me/videos/video-52161.mp4](Lokomat)
 
+# ZEROG®
 Outro dispositivo que também tem como objetivo facilitar as funções motoras e intensificar os resultados positivos é o ZeroG®, mecanismo de suspensão que ajusta automaticamente a tração garantindo o deslocamento seguro do paciente (Hidler et al, 2011). O vídeo abaixo apresente o equipamento auxiliando nas atividades motoras do paciente.
 
 [https://youtu.be/IDdtXn9oyC0](Exoesqueleto ZeroG)
