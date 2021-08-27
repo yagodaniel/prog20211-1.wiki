@@ -7,7 +7,7 @@ Uma das características deste equipamento é o uso de um sistema de haptic feed
 * Nível de assistência.
 
 Estes dados fornecem meios de monitoramento durante a terapia (atuando como feedback para o paciente) e também podem ser usados como medidas de desempenho em resposta à terapia. A Figura a seguir apresenta o exoesqueleto e suas principais funções.
-![Exoesqueleto Lokomat](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fteprel.pt%2Fproduto%2Fhocoma-lokomat%2F&psig=AOvVaw15NN_Ob4O-x0aYYKNnQcqf&ust=1630174488448000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPiL8t_n0fICFQAAAAAdAAAAABAD)
+![Exoesqueleto Lokomat](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.medicalexpo.com%2Fpt%2Fprod%2Fhocoma%2Fproduct-68750-438408.html&psig=AOvVaw15NN_Ob4O-x0aYYKNnQcqf&ust=1630174488448000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPiL8t_n0fICFQAAAAAdAAAAABAT)
 
 Portanto, o Lokomat é um exoesqueleto de alta tecnologia que pode se prender a um paciente imobilizado por danos no sistema nervoso e fazê-lo andar sobre uma esteira. As respostas do corpo à repetição dos movimentos controlados pelo robô são interpretadas pela equipe médica e terapêutica que supervisiona o paciente. Ao longo de várias sessões, o movimento reproduzido é tão semelhante à marcha natural que áreas do cérebro associadas aos processos fisiológicos do caminhar são estimuladas. Assim, o aparelho literalmente reensina o corpo a marchar. O vídeo a seguir apresenta o equipamento em funcionamento no auxílio da coordenação motora do paciente.
 
