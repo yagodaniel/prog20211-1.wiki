@@ -16,6 +16,6 @@ Portanto, o Lokomat é um exoesqueleto de alta tecnologia que pode se prender a 
 
 Outro dispositivo que também tem como objetivo facilitar as funções motoras e intensificar os resultados positivos é o ZeroG®, mecanismo de suspensão que ajusta automaticamente a tração garantindo o deslocamento seguro do paciente (Hidler et al, 2011). O vídeo abaixo apresente o equipamento auxiliando nas atividades motoras do paciente.
 
-[ https://www.youtube.com/watch?v=IDdtXn9oyC0](Exoesqueleto ZeroG)
+[https://youtu.be/IDdtXn9oyC0](Exoesqueleto ZeroG)
 
 
